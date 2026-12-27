@@ -1,4 +1,8 @@
-# TabTab Model Releases
+<p align="center">
+  <img src="icon.png" alt="TabTab icon" width="72" height="72" />
+</p>
+
+<h1 align="center">TabTab Model Releases</h1>
 
 Public model weight hosting and Privacy Policy for the **TabTab** browser extension (user-driven real-time web accessibility assistant).
 
